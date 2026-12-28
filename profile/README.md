@@ -1,0 +1,16 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logo-on-dark.png">
+  <img alt="Mabel" src="logo-on-light.png" width="320">
+</picture>
+
+**Your game's map and guide on a second screen, following you as you play.**
+
+Mabel runs on your gaming PC and shows the map, your items and what to do next on a phone, a tablet or any other screen with a browser. It only ever reads your game. It never changes it.
+
+Mabel is the new name for **GameSlate**. We're still moving in, so for now everything is at its old address:
+
+- **[Try the demo](https://ryandev.github.io/gameslate/demo/)**, in your browser
+- **[See the website](https://ryandev.github.io/gameslate/)**
+- **[Get the code, or report a problem](https://github.com/Ryandev/gameslate)**
+
+Free and open source.
