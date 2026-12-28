@@ -11,6 +11,7 @@ Mabel is the new name for **GameSlate**. We're still moving in, so for now every
 
 - **[Try the demo](https://ryandev.github.io/gameslate/demo/)**, in your browser
 - **[See the website](https://ryandev.github.io/gameslate/)**
+- **[Chat, get help or vote for a game](https://discord.gg/nb8NW72Skd)** on Discord
 - **[Get the code, or report a problem](https://github.com/Ryandev/gameslate)**
 
 Free and open source.
