@@ -9,7 +9,7 @@ Mabel runs on your gaming PC and shows your map, items and next step on a phone,
 
 ![A Doom-style game on a monitor, with Mabel's map on a tablet and its items on a phone beside it](devices.png)
 
-**[See the website](https://mabelguide.github.io/mabelguide/)** · **[Try the demo](https://mabelguide.github.io/mabelguide/demo/)** · **[Install it](https://github.com/mabelguide/mabelguide#install)** · **[Join the Discord](https://discord.gg/nb8NW72Skd)**
+**[See the website](https://mabelguide.github.io/mabelguide/)** · **[Install it](https://github.com/mabelguide/mabelguide#install)** · **[Join the Discord](https://discord.gg/nb8NW72Skd)**
 
 ### Finding your way around
 
